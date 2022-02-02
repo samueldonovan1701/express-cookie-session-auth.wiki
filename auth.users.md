@@ -32,7 +32,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 </td>
 <td>
     Default model for <code>.add(...)</code>.<br/>
-    <b>NOTE:</b> <code>model</code> will always have <code>.id</code> and <code>.password</code>. They will be added during <code>add()</code> and <code>set()</code> if not provided.
+    <b>NOTE:</b> Internally, <code>model</code> will always have <code>.id</code> and <code>.password</code>. They will be added during <code>add()</code> and <code>set()</code> if not provided.
 </td>
 </tr>
 <tr>
