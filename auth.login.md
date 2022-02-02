@@ -29,7 +29,7 @@
 <b>NOTE:</b> `req.session`/`.user`/`.groups` is updated upon successful login.
 
 # Endpoint
-`auth.login.endpoint` provides an optional ready-to-use endpoint for logging users in. As some functionality may want to be expanded
+`auth.login.endpoint` provides an optional ready-to-use endpoint for logging users in.
 
 `auth.login.endpoint` requires that `req.body` be defined with `req.body.username` and `req.body.password` as strings. This can be accomplished using `express.json()`. Various response codes are given depending on if the login was successful or not.
 
