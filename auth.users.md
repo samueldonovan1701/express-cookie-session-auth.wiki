@@ -20,6 +20,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 <tr>
 <td><h4><pre><code>.model</code></pre></h4></td>
 <td>
+<hr/>
 <pre>
 { 
     "id": "string",
@@ -27,6 +28,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
     ...
 }
 </pre>
+<hr/>
 </td>
 <td>
     Default model for <code>.add(...)</code>.<br/>
@@ -62,7 +64,10 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 </tr>
 <tr>
 <td><h4><pre><code>.all()</code></pre></h4></td>
-<td><code>[string]</code></td>
+<td>
+<hr/>
+<code>[string]</code>
+<hr/></td>
 <td>Retrieves a list of all user <code>id</code>s.</td>
 </tr>
 <tr>
