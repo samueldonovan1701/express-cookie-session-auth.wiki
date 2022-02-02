@@ -31,7 +31,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 </td>
 <td>
     Default model for .add(...).<br/>
-    <b>NOTE:</b>Internally, <code>model</code> will always have <code>.userID</code> and <code>.expires</code>. They will be added during <code>new()</code> and <code>set()</code> if not provided.
+    <b>NOTE:</b> Internally, <code>model</code> will always have <code>.userID</code> and <code>.expires</code>. They will be added during <code>new()</code> and <code>set()</code> if not provided.
 </td>
 <tr>
 <td><h4><pre><code>.purgeInterval</code></pre></h4></td>
