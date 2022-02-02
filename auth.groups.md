@@ -53,7 +53,8 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
             </td>
             <td>
                 Creates a new user.<br/>
-                Regardless of <code>model</code>, <code>model.id = id</code> and <code>model.password = password</code>.
+                Regardless of <code>model</code>, <code>model.id = id</code> and <code>model.password = password</code>.<br/>
+                <b>NOTE:</b> There is no validation of <code>userID</code>s: adding an ID not in <code>auth.users</code> will still work.
             </td>
         </tr>
         <tr>
