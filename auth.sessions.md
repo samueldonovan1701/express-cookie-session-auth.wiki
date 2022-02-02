@@ -131,7 +131,8 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             </td>
             <td>
                 Creates a new user session.<br/>
-                Regardless of <code>model</code>, <code>model.userID = userID</code> and <code>model.expires = Date.now() + maxAge</code>.
+                Regardless of <code>model</code>, <code>model.userID = userID</code> and <code>model.expires = Date.now() + maxAge</code>.<br/>
+                <b>NOTE:</b> There is no validation of <code>userID</code>: adding an ID not in <code>auth.users</code> will still work.
             </td>
         </tr>
         <tr>
