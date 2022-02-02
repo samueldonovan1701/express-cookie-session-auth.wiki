@@ -13,7 +13,7 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
 <thead>
 <tr>
 <th>Method/Property</th>
-<th>Returns</th>
+<th>Returns/Type</th>
 <th>Description
 <tbody>
 <tr>
@@ -31,7 +31,7 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
 </td>
 <td>
     Default model for <code>.add(...)</code>.<br/>
-    <b>NOTE:</b> <code>model</code> will always have <code>.id</code> and <code>.users[]</code>. They will be added if not provided.
+    <b>NOTE:</b> <code>model</code> will always have <code>.id</code> and <code>.users[]</code>. They will be added during <code>new()</code> and <code>set()</code> if not provided.
 </td>
 </tr>
 <tr>
