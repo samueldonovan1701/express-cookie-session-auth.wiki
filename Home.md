@@ -12,6 +12,9 @@ While `express-auth` provides default in-memory user, group, and session manager
     <td><A href="https://github.com/samueldonovan1701/express-auth/wiki">Wiki</a></td>
 </tr>
 <tr>
+    <td><A href="">npm</a></td>
+</tr>
+<tr>
     <td><A href="https://github.com/samueldonovan1701/express-auth/issues">Report an Issue</a></td>
 </tr>
 <tr>
