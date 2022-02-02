@@ -22,8 +22,8 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 <td>
 <pre>
 { 
-    "id":"string",
-    "password":"string"
+    "id": "string",
+    "password": "string"
 }
 </pre>
 </td>
