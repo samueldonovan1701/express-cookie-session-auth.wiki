@@ -2,7 +2,25 @@
 
 While `express-auth` provides default in-memory user, group, and session managers, these can easily be overridden with developer-provided interfaces.
 
+<hr/>
 
+<table>
+<tr>
+    <td><A href="https://github.com/samueldonovan1701/express-auth">GitHub</a></td>
+</tr>
+<tr>
+    <td><A href="https://github.com/samueldonovan1701/express-auth/wiki">Wiki</a></td>
+</tr>
+<tr>
+    <td><A href="https://github.com/samueldonovan1701/express-auth/issues">Report an Issue</a></td>
+</tr>
+<tr>
+    <td>Author: <a href="https://github.com/samueldonovan1701">Samuel Donovan</a></td>
+</tr>
+<tr>
+    <td>License: <a href="http://creativecommons.org/licenses/by-sa/3.0/us/">Creative Commons Attribution-ShareAlike 3.0 United States License</a></td>
+</tr>
+</table>
 
 # Usage
 ## Install
