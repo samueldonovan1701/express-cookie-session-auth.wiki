@@ -92,7 +92,8 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 </tr>
 <tr>
 <td><h4><pre><code>
-.new(userID, model=this.model,
+.new(userID, 
+     model=this.model,
      maxAge=this.maxAge)
 </code></pre></h4></td>
 <td>
