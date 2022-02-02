@@ -40,7 +40,7 @@ It is important to note that unauthorized requests will not reach the defined en
 
 ## Example
 <pre><code>
-app.use("/admin", auth.onlyUsers("admin"));
+app.use("/groups", auth.onlyUsers("admin"));
 
 app.get("/groups", (req, res) => {
     res.send(auth.groups.all());
