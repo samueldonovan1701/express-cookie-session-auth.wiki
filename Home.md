@@ -1,1 +1,3 @@
-Welcome to the express-auth wiki!
+app.use(cookieParser(xyz))
+app.use(express.json())
+app.use(auth);
