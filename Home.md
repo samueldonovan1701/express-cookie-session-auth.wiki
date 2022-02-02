@@ -25,14 +25,13 @@ While `express-auth` provides default in-memory user, group, and session manager
 </tr>
 </table>
 
-# Usage
-## Install
+# Install
 TODO: put on npm
 <pre><code>
 npm install express-auth
 </code></pre>
 
-## Setup
+# Setup
 <pre><code>
 const express = require('express');
 const app = express();
@@ -46,7 +45,8 @@ const auth = require('express-auth');
 app.use(auth);
 </code></pre>
 
-## Simple Example
+# Examples
+### Get User
 <pre><code>
 app.get('/', (req, res) => {
     if(req.user)
@@ -56,7 +56,7 @@ app.get('/', (req, res) => {
 });
 </code></pre>
 
-## Users & Groups
+### Users & Groups
 <pre><code>
 auth.users.add("John Doe", "password1234", {
     address: "1234 Main St.",
@@ -69,7 +69,7 @@ console.log(auth.users.get("John Doe");
 console.log(auth.groups.with("John Doe");
 </code></pre>
 
-## Logging in/out
+### Logging in/out
 <pre><code>
 app.post('/login', (req, res) => {
     let username = req.body.username;
@@ -84,7 +84,7 @@ app.post('/logout', (req, res) => {
 });
 </code></pre>
 
-## Restricting Access
+### Restricting Access
 <pre><code>
 app.use("/admin", auth.onlyUsers("admin"));
 
