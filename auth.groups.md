@@ -34,14 +34,14 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
                 <hr/>
             </td>
             <td>
-                Default model for <code>.add(...)</code>.<br/>
+                Default model for <code>.new(...)</code>.<br/>
                 <b>NOTE:</b> Internally, <code>model</code> will always have <code>.id</code> and <code>.users[]</code>. They will be added during <code>new()</code> and <code>set()</code> if not provided.
             </td>
         </tr>
         <tr>
             <td>
                 <h4>
-                    <pre><code>.add(id, users=[], model=this.model)</code></pre>
+                    <pre><code>.new(id, users=[], model=this.model)</code></pre>
                 </h4>
             </td>
             <td>
