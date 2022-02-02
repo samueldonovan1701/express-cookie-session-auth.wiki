@@ -1,4 +1,4 @@
-# Overview
+
 `auth.users` is responsible for maintaining a list of users and information regarding them. By default, `auth.users` is set to an instance of `UserManger`.
 
 The default `UserManager` only uses in-memory storage, and so shutting down the server will cause data to be lost. It is intended for testing and rapid development. 
