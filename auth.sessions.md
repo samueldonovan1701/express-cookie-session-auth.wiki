@@ -19,6 +19,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 <tr>
 <td><h4><pre><code>.model</code></pre></h4></td>
 <td>
+<hr/>
 <pre>
 { 
     "userID": "string",
@@ -26,6 +27,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
     ...
 }
 </pre>
+<hr/>
 </td>
 <td>
     Default model for .add(...).<br/>
@@ -33,43 +35,66 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 </td>
 <tr>
 <td><h4><pre><code>.purgeInterval</code></pre></h4></td>
-<td><code>number</code></td>
+<td>
+<hr/>
+<code>number</code>
+<hr/>
+</td>
 <td>Purge interval in ms for when sessions should be iterated through and deleted if expired.</td>
 </tr>
 <td><h4><pre><code>.maxAge</code></pre></h4></td>
-<td><code>number</code></td>
+<td>
+<hr/>
+<code>number</code>
+<hr/>
+</td>
 <td>Maximum age in ms that a session can last.</td>
 </tr>
 <tr>
 <td><h4><pre><code>.httpOnly</code></pre></h4></td>
-<td><code>bool</code></td>
+<td>
+<hr/>
+<code>bool</code>
+<hr/>
+</td>
 <td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.6"><code>HttpOnly Set-Cookie attribute</code></a></td>
 </tr>
 <tr>
 <td><h4><pre><code>.sameSite</code></pre></h4></td>
-<td><code>bool</code> / <code>string</code></td>
+<td>
+<hr/>
+<code>bool</code>
+<ul>
+    <li><code>true</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement.</li>
+    <li><code>false</code> will not set the <code>SameSite</code> attribute.</li>
+</ul>
+<hr/>
+<code>string</code>
+<ul>
+    <li><code>'lax'</code> will set the <code>SameSite</code> attribute to <code>Lax</code> for lax same site enforcement.</li>
+    <li><code>'none'</code> will set the <code>SameSite</code> attribute to <code>None</code> for an explicit cross-site cookie.</li>
+    <li><code>'strict'</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement.</li>
+</ul>
+<hr/>
+</td>
 <td>
     Specifies the boolean or string to be the value for the <a href="https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-rfc6265bis-03#section-4.1.2.7"><code>SameSite Set-Cookie attribute</code></a><br/>
-    <hr/>
-    <code>true</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement.<br/>
-    <hr/>
-    <code>false</code> will not set the <code>SameSite</code> attribute.<br/>
-    <hr/>
-    <code>'lax'</code> will set the <code>SameSite</code> attribute to <code>Lax</code> for lax same site enforcement.<br/>
-    <hr/>
-    <code>'none'</code> will set the <code>SameSite</code> attribute to <code>None</code> for an explicit cross-site cookie.<br/>
-    <hr/>
-    <code>'strict'</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement. <br/>
-    <hr/>
 </td>
 </tr>
 <tr>
 <td><h4><pre><code>.secure</code></pre></h4></td>
-<td><code>bool</code></td>
+<td>
+<hr/>
+<code>bool</code>
+<hr/>
+</td>
 <td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.5"><code>Secure Set-Cookie attribute</code></a></td>
 </tr>
 <tr>
-<td><h4><pre><code>.new(userID, model=this.model, maxAge=this.maxAge)</code></pre></h4></td>
+<td><h4><pre><code>
+.new(userID, model=this.model,
+     maxAge=this.maxAge)
+</code></pre></h4></td>
 <td>
     <hr/>
     <code>string sessionID</code> if the new session was created.<br/>
@@ -95,7 +120,11 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 </tr>
 <tr>
 <td><h4><pre><code>.all()</code></pre></h4></td>
-<td><code>[string]</code></td>
+<td>
+<hr/>
+<code>[string]</code>
+<hr/>
+</td>
 <td>Retrieves a list of all session <code>id</code>s.</td>
 </tr>
 <tr>
