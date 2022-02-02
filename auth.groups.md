@@ -21,7 +21,7 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
 <td>
 <pre>
 { 
-    "id":"string",
+    "id": "string",
     "users": ["string",...]
 }
 </pre>
