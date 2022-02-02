@@ -13,7 +13,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
 <thead>
 <tr>
 <th>Method/Property</th>
-<th>Returns</th>
+<th>Returns/Type</th>
 <th>Description
 <tbody>
 <tr>
