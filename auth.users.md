@@ -19,7 +19,14 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 <tbody>
 <tr>
 <td><h4><pre><code>.model</code></pre></h4></td>
-<td>-</td>
+<td>
+<pre>
+{ 
+    "id":"string",
+    "password":"string"
+}
+</pre>
+</td>
 <td>
     Default model for <code>.add(...)</code>.<br/>
     <b>NOTE:</b> <code>model</code> will always have <code>.id</code> and <code>.password</code>. They will be added if not provided.
