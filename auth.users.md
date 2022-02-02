@@ -14,7 +14,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 <thead>
 <tr>
 <th>Method/Property</th>
-<th>Returns</th>
+<th>Returns/Type</th>
 <th>Description
 <tbody>
 <tr>
