@@ -1,4 +1,3 @@
-``
 `auth.sessions` is responsible for maintaining a list of sessions and information regarding them. By default, `auth.sessions` is set to an instance of `SessionManager`.
 
 The default `SessionManager` only uses in-memory storage, and so shutting down the server will cause data to be lost.
