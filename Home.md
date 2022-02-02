@@ -15,7 +15,6 @@ npm install express-auth
 <pre><code>
 const express = require('express');
 const app = express();
-const port = 80;
 
 app.use(express.json()); //Not always needed
 
