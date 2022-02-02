@@ -1,0 +1,147 @@
+``
+`auth.sessions` is responsible for maintaining a list of sessions and information regarding them. By default, `auth.sessions` is set to an instance of `SessionManager`.
+
+The default `SessionManager` only uses in-memory storage, and so shutting down the server will cause data to be lost.
+
+As with the other managers, `auth.sessions` may be set to a developer-provided object, though it is necessary that the new `auth.sessions` has the same functions available as the default `SessionManager`, and that they return the same expected values. Extra functionality may be added with no affect to `express-auth`.
+
+**NOTE:** While it is not necessary that custom session models be supported by a developer provided user manager, it is imperative that the `get` function returns an object with an `userID` and `expires` field. 
+
+
+# Properties & Methods
+<table style="width: 100%;">
+<thead>
+<tr>
+<th>Method/Property</th>
+<th>Returns</th>
+<th>Description
+<tbody>
+<tr>
+<td><h4><pre><code>.model</code></pre></h4></td>
+<td>
+<pre>
+{ 
+    "userID": "string",
+    "expires": 0,           //in ms
+    ...
+}
+</pre>
+</td>
+<td>
+    Default model for .add(...).<br/>
+    <b>NOTE:</b> model will always have <code>.userID</code> and <code>.expires</code>. They will be added if not provided.
+</td>
+<tr>
+<td><h4><pre><code>.purgeInterval</code></pre></h4></td>
+<td><code>number</code></td>
+<td>Purge interval in ms for when sessions should be iterated through and deleted if expired.</td>
+</tr>
+<td><h4><pre><code>.maxAge</code></pre></h4></td>
+<td><code>number</code></td>
+<td>Maximum age in ms that a session can last.</td>
+</tr>
+<tr>
+<td><h4><pre><code>.httpOnly</code></pre></h4></td>
+<td><code>bool</code></td>
+<td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.6"><code>HttpOnly Set-Cookie attribute</code></a></td>
+</tr>
+<tr>
+<td><h4><pre><code>.sameSite</code></pre></h4></td>
+<td><code>bool</code> / <code>string</code></td>
+<td>
+    Specifies the boolean or string to be the value for the <a href="https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-rfc6265bis-03#section-4.1.2.7"><code>SameSite Set-Cookie attribute</code></a><br/>
+    <hr/>
+    <code>true</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement.<br/>
+    <hr/>
+    <code>false</code> will not set the <code>SameSite</code> attribute.<br/>
+    <hr/>
+    <code>'lax'</code> will set the <code>SameSite</code> attribute to <code>Lax</code> for lax same site enforcement.<br/>
+    <hr/>
+    <code>'none'</code> will set the <code>SameSite</code> attribute to <code>None</code> for an explicit cross-site cookie.<br/>
+    <hr/>
+    <code>'strict'</code> will set the <code>SameSite</code> attribute to <code>Strict</code> for strict same site enforcement. <br/>
+    <hr/>
+</td>
+</tr>
+<tr>
+<td><h4><pre><code>.secure</code></pre></h4></td>
+<td><code>bool</code></td>
+<td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.5"><code>Secure Set-Cookie attribute</code></a></td>
+</tr>
+<tr>
+<td><h4><pre><code>.new(userID, model=this.model, maxAge=this.maxAge)</code></pre></h4></td>
+<td>
+    <hr/>
+    <code>string sessionID</code> if the new session was created.<br/>
+    <hr/>
+</td>
+<td>
+    Creates a new user session.<br/>
+    Regardless of <code>model</code>, <code>model.userID = userID</code> and <code>model.expires = Date.now() + maxAge</code>.
+</td>
+</tr>
+<tr>
+<td><h4><pre><code>.get(id)</code></pre></h4></td>
+<td>
+    <hr/>
+    <code>model</code> of the session with the provided <code>id</code>.<br/>
+    <hr>
+    <code>undefined</code> if the session does not exist.<br/>
+    <hr/>
+    <code>false</code> if the session was unable to be retrieved (other).
+    <hr/>
+</td>
+<td>Retrieves a session.</td>
+</tr>
+<tr>
+<td><h4><pre><code>.all()</code></pre></h4></td>
+<td><code>[string]</code></td>
+<td>Retrieves a list of all session <code>id</code>s.</td>
+</tr>
+<tr>
+<td><h4><pre><code>.set(id, model)</code></pre></h4></td>
+<td>
+    <hr/>
+    <code>true</code> if the session was successfully updated.<br/>
+    <hr>
+    <code>undefined</code> if the session does not exist.<br/>
+    <hr/>
+    <code>false</code> if the session was unable to be updated (other).
+    <hr/>
+</td>
+<td>
+    Updates a session's <code>model</code>.<br/>
+    <b>NOTE:</b> While the model's <code>expires</code> can be updated using this method, it must be defined as a <code>Date</code>.<br/>
+    <b>NOTE:</b> While the model's <code>userID</code> can be updated using this method, it must be defined as a string.<br/>
+</td>
+</tr>
+<tr>
+<td><h4><pre><code>.del(id)</code></pre></h4></td>
+<td>
+    <hr/>
+    <code>true</code> if the session was deleted.<br/>
+    <hr/>
+    <code>undefined</code> if the session was not deleted because it did not exist.<br/>
+    <hr/>
+    <code>false</code> if the session was not deleted (other).<br/>
+    <hr/>
+</td>
+<td>Deletes a session.</td>
+</tr>
+<tr>
+<td><h4><pre><code>.purge()</code></pre></h4></td>
+<td>-</td>
+<td>Deletes all expired sessions.</td>
+</tr>
+<tr>
+<td><h4><pre><code>.startPeriodicPurging()</code></pre></h4></td>
+<td>-</td>
+<td>Starts periodically purging expired sessions based on <code>.purgeInterval</code></td>
+</tr>
+<tr>
+<td><h4><pre><code>.stopPeriodicPurging()</code></pre></h4></td>
+<td>-</td>
+<td>Stops periodically purging expired sessions</td>
+</tr>
+</tbody>
+</table>
