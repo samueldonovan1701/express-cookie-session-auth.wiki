@@ -17,7 +17,7 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
             <th>Description
     <tbody>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.model</code></pre>
                 </h4>
@@ -39,8 +39,8 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
             </td>
         </tr>
         <tr>
-            <td>
-                <h4>☆
+            <td>☆
+                <h4>
                     <pre><code>.new(id, users=[], model=this.model)</code></pre>
                 </h4>
             </td>
@@ -58,8 +58,8 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
             </td>
         </tr>
         <tr>
-            <td>
-                <h4>☆
+            <td>☆
+                <h4>
                     <pre><code>.get(id)</code></pre>
                 </h4>
             </td>
@@ -124,8 +124,8 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
             </td>
         </tr>
         <tr>
-            <td>
-                <h4>☆
+            <td>☆
+                <h4>
                     <pre><code>.del(id)</code></pre>
                 </h4>
             </td>
@@ -142,4 +142,4 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
         </tr>
     </tbody>
 </table>
-<b>☆<b> This method or property a requirement when providing your own implementation
+☆ This method or property a requirement when providing your own implementation
