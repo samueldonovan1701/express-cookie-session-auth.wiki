@@ -27,7 +27,6 @@ While `express-cookie-session-auth` provides default in-memory user, group, and 
 </table>
 
 # Install
-TODO: put on npm
 <pre><code>
 npm install express-cookie-session-auth
 </code></pre>
