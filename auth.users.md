@@ -27,8 +27,8 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
                 <hr/>
                 <pre>
 { 
-    "id": "string",
-    "password": "string",
+    "id": "string", ☆
+    "password": "string", ☆
     ...
 }
 </pre>
@@ -127,4 +127,4 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
     </tbody>
 </table>
-☆ This method a requirement when providing your own implementation
+☆ This method or property a requirement when providing your own implementation
