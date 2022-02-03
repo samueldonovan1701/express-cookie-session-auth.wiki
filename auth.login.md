@@ -44,7 +44,7 @@ app.use(express.json()); //Needed
 const cookieParser = require('cookie-parser');
 app.use(cookieParser("secret"));
 
-const auth = require('express-auth');
+const auth = require('express-cookie-session-auth');
 app.use(auth);
 
 app.post("/login", auth.login.endpoint);
