@@ -41,7 +41,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
         <tr>
             <td>
-                <h4>
+                <h4>☆
                     <pre><code>.add(id, password, model=this.model)</code></pre>
                 </h4>
             </td>
@@ -59,7 +59,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
         <tr>
             <td>
-                <h4>
+                <h4>☆
                     <pre><code>.get(id)</code></pre>
                 </h4>
             </td>
@@ -89,7 +89,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
         <tr>
             <td>
-                <h4>
+                <h4>☆
                     <pre><code>.set(id, model)</code></pre>
                 </h4>
             </td>
@@ -110,7 +110,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
         <tr>
             <td>
-                <h4>
+                <h4>☆
                     <pre><code>.del(id)</code></pre>
                 </h4>
             </td>
@@ -127,3 +127,4 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
     </tbody>
 </table>
+☆ This method a requirement when providing your own implementation
