@@ -16,7 +16,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             <th>Description
     <tbody>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.model</code></pre>
                 </h4>
@@ -25,8 +25,8 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
                 <hr/>
                 <pre>
 { 
-    "userID": "string",
-    "expires": 0,           //in ms
+    "userID": "string",☆
+    "expires": 0,      ☆     //in ms
     ...
 }
 </pre>
@@ -49,7 +49,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             </td>
             <td>Purge interval in ms for when sessions should be iterated through and deleted if expired.</td>
         </tr>
-        <td>
+        <td>☆
             <h4>
                 <pre><code>.maxAge</code></pre>
             </h4>
@@ -62,7 +62,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
         <td>Maximum age in ms that a session can last.</td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.httpOnly</code></pre>
                 </h4>
@@ -75,7 +75,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             <td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.6"><code>HttpOnly Set-Cookie attribute</code></a></td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.sameSite</code></pre>
                 </h4>
@@ -101,7 +101,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             </td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.secure</code></pre>
                 </h4>
@@ -114,7 +114,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             <td>Specifies a session cookie's <a href="https://datatracker.ietf.org/doc/html/rfc6265#section-5.2.5"><code>Secure Set-Cookie attribute</code></a></td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>
 .new(userID, 
@@ -135,7 +135,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             </td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.get(id)</code></pre>
                 </h4>
@@ -165,7 +165,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             <td>Retrieves a list of all session <code>id</code>s.</td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.set(id, model)</code></pre>
                 </h4>
@@ -186,7 +186,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             </td>
         </tr>
         <tr>
-            <td>
+            <td>☆
                 <h4>
                     <pre><code>.del(id)</code></pre>
                 </h4>
@@ -231,3 +231,4 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
         </tr>
     </tbody>
 </table>
+☆ This method or property a requirement when providing your own implementation
