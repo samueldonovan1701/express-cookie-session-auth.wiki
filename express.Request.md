@@ -1,4 +1,4 @@
-By using `app.use(auth)`, <a href="https://expressjs.com/en/api.html#req">`express.Request`</a> will be extended to provide information on the current session (if any).
+By using `app.use(auth)`, <a href="https://expressjs.com/en/api.html#req">`express.Request`</a> will be populated with information on the current session (if any).
 
 # Properties & Methods
 <table style="width: 100%;">
