@@ -6,7 +6,7 @@ The default `UserManager` only uses in-memory storage, so shutting down the serv
 As with the other managers, `auth.users` may be set to a developer-provided object, though it is necessary that the new `auth.users` has the same functions available as the default `UserManager`, and that returned values are of the same type. Extra functionality may be added with no affect to `express-cookie-session-auth`.
 
 
-**NOTE:** While it is not necessary that custom user models be supported by a developer provided user manager, it is imperative that the `get` function returns an object with an `id` and `password`. 
+**NOTE:** `users.get` should always return an object with an `id` and `password`. 
 
 
 # Properties & Methods
