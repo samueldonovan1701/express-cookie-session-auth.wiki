@@ -5,6 +5,7 @@ The default `SessionManager` only uses in-memory storage, so shutting down the s
 As with the other managers, `auth.sessions` may be set to a developer-provided object, though it is necessary that the new `auth.sessions` has the required functions (see table below). Extra functionality may be added with no affect to `express-cookie-session-auth`.
 
 # Properties & Methods
+☆ This method or property a requirement when providing your own implementation
 <table style="width: 100%;">
     <thead>
         <tr>
@@ -219,7 +220,10 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
                 </h4>
             </td>
             <td>-</td>
-            <td>Starts periodically purging expired sessions based on <code>.purgeInterval</code></td>
+            <td>
+                Starts periodically purging expired sessions based on <code>.purgeInterval</code>.<br\>
+                Called automatically on startup.
+            </td>
         </tr>
         <tr>
             <td>
@@ -232,4 +236,3 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
         </tr>
     </tbody>
 </table>
-☆ This method or property a requirement when providing your own implementation
