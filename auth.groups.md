@@ -1,12 +1,8 @@
 `auth.groups` is responsible for maintaining a list of groups and information regarding them. By default, `auth.groups` is set to an instance of `GroupManager`.
+ 
+The default `GroupManager` only uses in-memory storage, so shutting down the server will cause all data to be lost. It is intended for testing and rapid development. 
 
-The default `GroupManager` only uses in-memory storage, and so shutting down the server will cause data to be lost. It is intended for testing and rapid development. 
-
-As with the other managers, `auth.groups` may be set to a developer-provided object, though it is necessary that the new `auth.groups` has the same functions available as the default `GroupManager`, and that they return the same expected values. Extra functionality may be added with no affect to `express-auth`.
-
-
-**NOTE:** While it is not necessary that custom group models be supported by a developer provided user manager, it is imperative that the `get` function returns an object with an `id` a `users` list. 
-
+As with the other managers, `auth.groups` may be set to a developer-provided object, though it is necessary that the new `auth.groups` has the required functions (see table below). Extra functionality may be added with no affect to `express-cookie-session-auth`.
 
 # Properties & Methods
 <table style="width: 100%;">
@@ -72,7 +68,10 @@ As with the other managers, `auth.groups` may be set to a developer-provided obj
                 <code>false</code> if the group was unable to be retrieved (other).
                 <hr/>
             </td>
-            <td>Retrieves a group.</td>
+            <td>
+                Retrieves a Group.<br/>
+                <b>NOTE:</b> This function must always return an object with an <code>id</code> and <code>users</code> list. 
+            </td>
         </tr>
         <tr>
             <td>☆
