@@ -34,9 +34,8 @@
 `auth.login.endpoint` requires that `req.body` be defined with `req.body.username` and `req.body.password` as strings. This can be accomplished using `express.json()`. Various response codes are given depending on if the login was successful or not.
 
 ## Example
-<pre><code>
-
-const express = require('express');
+<pre>
+<code>const express = require('express');
 const app = express();
 
 app.use(express.json()); //Needed
@@ -51,8 +50,8 @@ app.post("/login", auth.login.endpoint);
 </code></pre>
 
 ## Expected Body
-<pre><code>
-{
+<pre>
+<code>{
     "username": "string",
     "password": "string
 }
