@@ -10,6 +10,7 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
 
 
 # Properties & Methods
+☆ This method or property a requirement when providing your own implementation
 <table style="width: 100%;">
     <thead>
         <tr>
@@ -127,4 +128,3 @@ As with the other managers, `auth.users` may be set to a developer-provided obje
         </tr>
     </tbody>
 </table>
-☆ This method or property a requirement when providing your own implementation
