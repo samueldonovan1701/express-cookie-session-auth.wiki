@@ -2,7 +2,7 @@
 
 # Middleware
 
-[[express.Request]]
+[[express-cookie-session-auth]]
 
 [[auth.onlyUsers]]
 
