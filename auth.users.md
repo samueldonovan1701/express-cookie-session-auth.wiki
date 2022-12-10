@@ -1,7 +1,7 @@
 
 `auth.users` is responsible for maintaining a list of users and information regarding them. By default, `auth.users` is set to an instance of `UserManger`.
 
-The default `UserManager` only uses in-memory storage, and so shutting down the server will cause data to be lost. It is intended for testing and rapid development. 
+The default `UserManager` only uses in-memory storage, so shutting down the server will cause all data to be lost. It is intended for testing and rapid development. 
 
 As with the other managers, `auth.users` may be set to a developer-provided object, though it is necessary that the new `auth.users` has the same functions available as the default `UserManager`, and that they return the same expected values. Extra functionality may be added with no affect to `express-auth`.
 
