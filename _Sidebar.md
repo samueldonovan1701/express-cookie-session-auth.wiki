@@ -1,6 +1,14 @@
 [[Home]]
 
+# Middleware
+
 [[express.Request]]
+
+[[auth.onlyUsers]]
+
+[[auth.onlyGroups]]
+
+# Data Managers
 
 [[auth.users]]
 
@@ -8,10 +16,14 @@
 
 [[auth.sessions]]
 
+# Functions
+
 [[auth.login]]
 
 [[auth.logout]]
 
-[[auth.onlyUsers]]
+# Built-in Endpoints
 
-[[auth.onlyGroups]]
+[[auth.login.endpoint]]
+
+[[auth.logout.endpoint]]
