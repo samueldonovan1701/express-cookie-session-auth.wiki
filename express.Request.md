@@ -76,5 +76,17 @@ By using `app.use(auth)`, <a href="https://expressjs.com/en/api.html#req">`expre
                 The current session's model.
             </td>
         </tr>
+<tr>
+            <td>
+                <h4>
+                    <pre><code>.loggedIn</code></pre>
+                </h4>
+            </td>
+            <td colspan=2>
+                <hr/>
+                Alias for <code>req.session !== undefed</code>.
+                <hr/>
+            </td>
+        </tr>
     </tbody>
 </table>
