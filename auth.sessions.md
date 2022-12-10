@@ -1,11 +1,8 @@
 `auth.sessions` is responsible for maintaining a list of sessions and information regarding them. By default, `auth.sessions` is set to an instance of `SessionManager`.
 
-The default `SessionManager` only uses in-memory storage, and so shutting down the server will cause data to be lost.
+The default `SessionManager` only uses in-memory storage, so shutting down the server will cause all data to be lost.
 
-As with the other managers, `auth.sessions` may be set to a developer-provided object, though it is necessary that the new `auth.sessions` has the same functions available as the default `SessionManager`, and that they return the same expected values. Extra functionality may be added with no affect to `express-auth`.
-
-**NOTE:** While it is not necessary that custom session models be supported by a developer provided user manager, it is imperative that the `get` function returns an object with an `userID` and `expires` field. 
-
+As with the other managers, `auth.sessions` may be set to a developer-provided object, though it is necessary that the new `auth.sessions` has the required functions (see table below). Extra functionality may be added with no affect to `express-cookie-session-auth`.
 
 # Properties & Methods
 <table style="width: 100%;">
@@ -148,6 +145,10 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
                 <hr/>
                 <code>false</code> if the session was unable to be retrieved (other).
                 <hr/>
+            </td>
+            <td>
+                Retrieves a session.<br/>
+                <b>NOTE:</b> This function must always return an object with an <code>userID</code> and <code>expires</code>. 
             </td>
             <td>Retrieves a session.</td>
         </tr>
