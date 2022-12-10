@@ -222,7 +222,7 @@ As with the other managers, `auth.sessions` may be set to a developer-provided o
             <td>-</td>
             <td>
                 Starts periodically purging expired sessions based on <code>.purgeInterval</code>.<br\>
-                Called automatically on startup.
+                Called in constructor.
             </td>
         </tr>
         <tr>
