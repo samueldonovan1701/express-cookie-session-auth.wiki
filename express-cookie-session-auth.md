@@ -76,16 +76,20 @@ By using `app.use(express-cookie-session-auth)`, <a href="https://expressjs.com/
                 The current session's model.
             </td>
         </tr>
-<tr>
+        <tr>
             <td>
                 <h4>
                     <pre><code>.loggedIn</code></pre>
                 </h4>
             </td>
-            <td colspan=2>
+            <td>
                 <hr/>
-                Alias for <code>req.session !== undefed</code>.
+                <code>req.session</code>
                 <hr/>
+            </td>
+            <td>
+                Tells if the user is logged in or not.<br/>
+                <b>Note:</b> This is a <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/get">getter</a> that returns <code>req.session</code>
             </td>
         </tr>
     </tbody>
