@@ -102,7 +102,7 @@ Express is distributed under the <a href="https://creativecommons.org/licenses/b
 
 `cookie-parser` is distributed under the <a href="https://github.com/expressjs/cookie-parser/blob/HEAD/LICENSE">MIT license</a>.
 
-### <a href="https://expressjs.com/en/api.html#express.json">express.json()</a> (optional)
+### <a href="https://expressjs.com/en/api.html#express.json">express.json()</a>
 Used by the `auth.login.endpoint` for the username and password. Does not need to be used if `auth.login.endpoint` is never used.
 
 This module is included with Express.
