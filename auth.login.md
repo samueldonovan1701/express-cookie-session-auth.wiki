@@ -38,8 +38,6 @@
 <code>const express = require('express');
 const app = express();
 
-app.use(express.json()); //Needed
-
 const cookieParser = require('cookie-parser');
 app.use(cookieParser("secret"));
 
